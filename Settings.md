@@ -1,12 +1,12 @@
 # Installation
 
-PhyloCartoPlot is available from PyPI:
+PhyloGeoPlot is available from PyPI:
 
 ```bash
-pip install phylocartoplot
+pip install phylogeoplot
 ```
 
-PhyloCartoPlot requires **Python >= 3.10**.
+PhyloGeoPlot requires **Python >= 3.10**.
 
 Main dependencies include:
 
