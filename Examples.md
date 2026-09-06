@@ -2,7 +2,7 @@
 
 Complete walkthrough notebooks and sample datasets are available in the GitHub repository:
 
-[PhyloCartoPlot GitHub repository](https://github.com/tahiri-lab/PhyloCartoPlot)
+[PhyloGeoPlot GitHub repository](https://github.com/tahiri-lab/PhyloGeoPlot)
 
 The repository currently includes two principal use cases.
 
@@ -14,8 +14,8 @@ Trait values such as caffeine concentration can be represented using a continuou
 
 Example notebooks:
 
-- [PhyloCartoPlot walkthrough](https://github.com/tahiri-lab/PhyloCartoPlot/blob/main/examples/use_case_1/01_phylocartoplot_walkthrough.ipynb)
-- [Tree-to-map raster walkthrough](https://github.com/tahiri-lab/PhyloCartoPlot/blob/main/examples/use_case_1/02_tree_to_map_raster_walkthrough.ipynb)
+- [PhyloGeoPlot walkthrough](https://github.com/tahiri-lab/PhyloGeoPlot/blob/main/examples/use_case_1/01_phylogeoplot_walkthrough.ipynb)
+- [Tree-to-map raster walkthrough](https://github.com/tahiri-lab/PhyloGeoPlot/blob/main/examples/use_case_1/02_tree_to_map_raster_walkthrough.ipynb)
 
 Sample data are available under:
 
@@ -29,9 +29,9 @@ This example illustrates linked phylogenetic and geographic visualization for Cu
 
 Example notebook:
 
-- [Cumacea tree-to-map walkthrough](https://github.com/tahiri-lab/PhyloCartoPlot/blob/main/examples/use_case_2/03_tree_to_map_walkthrough.ipynb)
+- [Cumacea tree-to-map walkthrough](https://github.com/tahiri-lab/PhyloGeoPlot/blob/main/examples/use_case_2/03_tree_to_map_walkthrough.ipynb)
 
-![Tree-to-map Cumacea in North Atlantic](https://github.com/tahiri-lab/PhyloCartoPlot/blob/main/images/tree2map_cumacea.png?raw=1)
+![Tree-to-map Cumacea in North Atlantic](https://github.com/tahiri-lab/PhyloGeoPlot/blob/main/images/tree2map_cumacea.png?raw=1)
 
 Sample data are available under:
 
@@ -46,8 +46,8 @@ The example datasets and notebooks are maintained in the GitHub repository and a
 To reproduce the examples, clone the repository:
 
 ```bash
-git clone https://github.com/tahiri-lab/PhyloCartoPlot.git
-cd PhyloCartoPlot
+git clone https://github.com/tahiri-lab/PhyloGeoPlot.git
+cd PhyloGeoPlot
 ```
 
 Install the package in editable mode with the development dependencies:
@@ -70,7 +70,7 @@ examples/
 For example:
 
 ```bash
-python -m phylocartoplot.preprocessing.format_gbif_data \
+python -m phylogeoplot.preprocessing.format_gbif_data \
     examples/sample_data/use_case_1/gbif_coffea_ex3.csv \
     examples/sample_data/use_case_1/node_names.csv
 ```
