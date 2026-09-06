@@ -5,7 +5,7 @@ A typical workflow consists of preparing occurrence data, optionally adding meta
 ### 1 – Format GBIF occurrence data
 
 ```bash
-python -m phylocartoplot.preprocessing.format_gbif_data \
+python -m phylogeoplot.preprocessing.format_gbif_data \
     gbif_occurrences.csv \
     node_names.csv
 ```
@@ -13,7 +13,7 @@ python -m phylocartoplot.preprocessing.format_gbif_data \
 ### 2 – Add trait metadata
 
 ```bash
-python -m phylocartoplot.preprocessing.add_metadata \
+python -m phylogeoplot.preprocessing.add_metadata \
     gbif_occurrences_formatted.csv \
     trait_metadata.csv
 ```
@@ -21,16 +21,16 @@ python -m phylocartoplot.preprocessing.add_metadata \
 ### 3 – Build a phylogenetic tree
 
 ```bash
-python -m phylocartoplot.preprocessing.build_phylogenetic_tree \
+python -m phylogeoplot.preprocessing.build_phylogenetic_tree \
     sequences.fasta
 ```
 
 ### 4 – Visualize the phylogeny and geographic data
 
 ```python
-from phylocartoplot.visualisation.tree_to_map_raster import PhyloCartoPlotter
+from phylogeoplot.visualisation.tree_to_map_raster import PhyloGeoPlotter
 
-plotter = PhyloCartoPlotter(
+plotter = PhyloGeoPlotter(
     nwk_file="sequences_tree.nwk",
     gps_file="coordinates.csv",
     offset_file="offsets.csv",
@@ -42,11 +42,11 @@ plotter.plot()
 plotter.save(output_dir="output")
 ```
 
-Raster input is optional. PhyloCartoPlot can also generate linked phylogenetic and geographic visualizations without an environmental raster.
+Raster input is optional. PhyloGeoPlot can also generate linked phylogenetic and geographic visualizations without an environmental raster.
 
 ## Input data
 
-PhyloCartoPlot works with standard biological and geospatial data formats.
+PhyloGeoPlot works with standard biological and geospatial data formats.
 
 ### Phylogenetic tree
 
@@ -55,7 +55,7 @@ Phylogenetic trees are supplied in **Newick (`.nwk`)** format.
 Trees may be generated externally or created from aligned sequence data using:
 
 ```bash
-python -m phylocartoplot.preprocessing.build_phylogenetic_tree sequences.fasta
+python -m phylogeoplot.preprocessing.build_phylogenetic_tree sequences.fasta
 ```
 
 ### Geographic occurrence data
@@ -65,7 +65,7 @@ Geographic occurrence data are supplied as CSV files containing taxon or specime
 GBIF occurrence exports can be reformatted using:
 
 ```bash
-python -m phylocartoplot.preprocessing.format_gbif_data
+python -m phylogeoplot.preprocessing.format_gbif_data
 ```
 
 ### Trait metadata
@@ -95,9 +95,9 @@ Raster support is provided through Rasterio.
 
 ## Trait-based visualization
 
-PhyloCartoPlot can apply the same trait-based color encoding to phylogenetic elements, mapped occurrences, and connecting lines.
+PhyloGeoPlot can apply the same trait-based color encoding to phylogenetic elements, mapped occurrences, and connecting lines.
 
-![PhyloCartoPlot tree-to-map visualization](https://github.com/tahiri-lab/PhyloCartoPlot/blob/main/images/tree2map_caff_raster.png?raw=1)
+![PhyloGeoPlot tree-to-map visualization](https://github.com/tahiri-lab/PhyloGeoPlot/blob/main/images/tree2map_caff_raster.png?raw=1)
 
 
 This allows phylogenetic relationships, geographic distributions, and quantitative traits to be examined together within a single figure.
