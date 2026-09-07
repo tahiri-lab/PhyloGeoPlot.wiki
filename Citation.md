@@ -17,6 +17,8 @@ pip show phylogeoplot
 ## Source repository
 
 https://github.com/tahiri-lab/PhyloGeoPlot
+https://zenodo.org/records/22165027
+https://pypi.org/project/phylogeoplot/
 
 ## License
 
